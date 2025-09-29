@@ -1,0 +1,23 @@
+i
+# コンパイル生成物
+*.class
+/out/
+/target/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# OS依存
+.DS_Store
+*.log
+
+.metadata
+
+ /Servers/
+/.metadata/
